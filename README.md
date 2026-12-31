@@ -1,180 +1,51 @@
-# <div align="center">👨‍💻 Wilson Ejulu | AI/ML Engineer</div>
+# Wilson Ejulu
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=0EE6B7&center=true&vCenter=true&multiline=true&random=false&width=800&height=120&lines=Building+intelligent+systems+that+learn;Crafting+AI+that+delivers+real-world+value;MSc+AI+Engineering+%28Carnegie+Mellon+University%29" alt="Typing SVG" />
-</div>
+### Data scientist and AI engineer. I train models, build AI assistants, and ship the products that put them to work.
 
-<div align="center">
-  <table border="0" cellspacing="0" cellpadding="0">
-    <tr>
-      <td align="center">
-        <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="35" />
-      </td>
-      <td align="center">
-          <strong>Full-stack AI/ML engineer specializing in end-to-end ML systems, AI automation,  LLM agents, and ML infrastructure — building systems that solve real-world problems at scale.</strong>
-      </td>
-      <td align="center">
-        <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="35" />
-      </td>
-    </tr>
-  </table>
-</div>
+At UNHCR, the UN Refugee Agency, I designed and built a **live early-warning platform covering 25 countries**, from a pipeline processing about 2 million records to the map in the browser. At Carnegie Mellon, where I earned my MSc in Engineering Artificial Intelligence, I was the primary developer of **an AI assistant that writes, runs and corrects Python code**.
 
-<div align="center">
-  <a href="https://ug.linkedin.com/in/ejuluwilson">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=wejulu@alumni.cmu.edu">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
+**[See the live platform](https://clifdew-grid-dashboard.unhcr.org)** · **[See the AI assistant](#an-ai-assistant-that-writes-runs-and-corrects-python-code)** · **[LinkedIn](https://www.linkedin.com/in/ejuluwilson)** · **[Email me](mailto:wejulu@alumni.cmu.edu)**
 
-## <div align="center">🧠 About Me</div>
+## An AI assistant that writes, runs and corrects Python code
 
-<table align="center" border="none">
-  <tr>
-    <td width="60%">
-      <ul>
-        <li>🔥 MSc AI Engineering (Carnegie Mellon University)</li>
-        <li>🔥 Specialized in applied ML, AI system architecture & scalable infrastructure</li>
-        <li>🔥 Passionate about building production-ready MLOps pipelines & intelligent agents</li>
-        <li>🔥 Currently developing AI agents that enhance ML engineering workflows</li>
-      </ul>
-    </td>
-    <td width="40%">
-      <div align="center">
-        <img src="https://media.giphy.com/media/3ohs4BSacFKI7A717y/giphy.gif" width="200" alt="AI Brain" />
-      </div>
-    </td>
-  </tr>
-</table>
+**JupyterBuddy** lets you work with a Jupyter notebook in plain language. Below, it hits an error while calculating correlations on mixed data. It identifies the problem, selects the numerical columns, reruns the code and produces the heatmap.
 
-## <div align="center">🛠️ Technologies & Tools</div>
+<img src="assets/jupyterbuddy-demo.gif" alt="JupyterBuddy hits an error in a notebook, corrects its own code and produces a correlation heatmap" width="100%">
 
-### <div align="center">AI & ML Tools</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/LangChain-00C4CC?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-FF6B6B?style=for-the-badge&logo=graph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFBD59?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace" />
-</div>
+<sub>Team demonstration, shown at 2x speed.</sub>
 
-### <div align="center">Programming & Development</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FirstApi-00A98F?style=for-the-badge&logo=FirstApi&logoColor=white" alt="FirstApi" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C/C++" />
+I was the primary developer in a four-person MSc capstone team. The capstone also included document retrieval, using SentenceTransformers embeddings and FAISS indexes.
 
-</div>
+**Code:** [backend](https://github.com/CMU-MSEAI-2025-CAP-JupyterTeam/juppyterBuddy-backend) · [JupyterLab extension](https://github.com/CMU-MSEAI-2025-CAP-JupyterTeam/JupyterBuddy-frontend)
 
-### <div align="center">Cloud & DevOps</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white" alt="Istio" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-</div>
+`LangGraph` `LangChain` `FastAPI` `WebSockets` `React` `TypeScript`
 
-### <div align="center">Data Analysis & Geospatial</div>
-<div align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" alt="QGIS" />
-  <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGIS" />
-  <img src="https://img.shields.io/badge/GeoPandas-3399FF?style=for-the-badge&logo=pandas&logoColor=white" alt="GeoPandas" />
-</div>
+## A live early-warning platform across 25 countries
 
-## <div align="center">🚀 Key Projects</div>
+**CLIFDEW-GRID** combines about 2 million climate, conflict and population records, going back to 2000, with predictions from UNHCR's modelling team. I designed and built the platform end to end: the Databricks pipeline, the API, the interactive map, single sign-on and deployment. I also cut one key data request from 25.9 seconds to under 0.2.
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://media.giphy.com/media/JqDeI2yjpSRgdh35oe/giphy.gif" width="100" />
-      <br />
-      <h3>JupyterBuddy: ML Workflow Assistant</h3>
-      <p>LangGraph-powered AI assistant integrated with Jupyter that automates data analysis, code generation, and ML workflow orchestration via natural language. <b>Tech:</b> LangChain, OpenAI, React</p>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://media.giphy.com/media/L3bj6t3opdeNddYCyl/giphy.gif" width="100" />
-      <br />
-      <h3>AI-Powered Incident Detection</h3>
-      <p>Built real-time anomaly detection and severity-based incident classifiers on Kubernetes, reducing false alarms by 30%. <b>Tech:</b> TensorFlow, K8s, Prometheus</p>
-    </td>
-    <td align="center">
-      <img src="https://media.giphy.com/media/eNAsjO55tPbgaor7ma/giphy.gif" width="100" />
-      <br />
-      <h3>Wetland Degradation Detector</h3>
-      <p>Developed a time-series model with a 98.4% accuracy rate in detecting wetland degradation using Sentinel-1 satellite imagery, reducing field visit costs by 27%. <b>Tech:</b> PyTorch, Docker</p>
-    </td>
+<a href="https://clifdew-grid-dashboard.unhcr.org"><img src="assets/clifdew-grid.png" alt="CLIFDEW-GRID map showing accumulated drought across Central and East Africa" width="100%"></a>
 
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://media.giphy.com/media/QvpqIQAAl66EfoTJj8/giphy.gif" width="100" />
-      <br />
-      <h3>Emergency Social Network (ESN)</h3>
-      <p>Disaster-response application enabling real-time resource sharing and coordination during crises. <b>Tech:</b> Node.js, React.js, MongoDB</p>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://media.giphy.com/media/DAtJCG1t3im1G/giphy.gif" width="100" />
-      <br />
-      <h3>Plaid Shell (plaidsh)</h3>
-      <p>Developed a fully-featured Linux shell in C with built-in commands, I/O redirection, piping, and interactive editing features like command history and tab completion. <b>Tech:</b> C, Unix System Calls, GNU Readline</p>
-    </td>
-    <td align="center">
-      <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="100" />
-      <br />
-      <h3>Building Footprint Extraction</h3>
-      <p>CNN-based system for automated extraction of building footprints from satellite imagery, achieving a 96.2% F1 score. <b>Tech:</b> TensorFlow, QGIS</p>
-    </td>
-  </tr>
-</table>
+**[Open the live platform](https://clifdew-grid-dashboard.unhcr.org)**
 
-## <div align="center">🎓 Education</div>
+`Python` `PySpark` `Databricks` `FastAPI` `React` `TypeScript` `MapLibre` `Docker` `Azure`
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github.com/EjuluWilson/EjuluWilson/blob/main/cmu.png?raw=true" width="100" />      <h3>Carnegie Mellon University</h3>
-      <p>MSc in Engineering Artificial Intelligence</p>
-      <p>Specializations: Machine Learning, Data Analytics, and AI System Design</p>
-      <p><strong>Expected May 2025</strong></p>
-    </td>
-    <td align="center">
-      <img src="https://github.com/EjuluWilson/EjuluWilson/blob/main/mak.jpeg" width="100" />
-      <h3>Makerere University</h3>
-      <p>Bachelor of Science in Computer Engineering</p>
-      <p>Relevant Courses: Statistics, Calculus, Data Structures and Algorithms</p>
-      <p><strong>2016-2022</strong></p>
-    </td>
-  </tr>
-</table>
+## Machine learning and applied data science
 
-## <div align="center">🤝 Let's Connect</div>
+- **Speech recognition** (Carnegie Mellon). Implemented an encoder-decoder Transformer in PyTorch, trained it on 100 hours of LibriSpeech audio with a joint CTC and cross-entropy loss, and evaluated it on character error rate.
+- **Face classification and verification** (Carnegie Mellon). Experimented with convolutional and residual networks and ArcFace loss across 8,631 identities, and evaluated verification with ROC-AUC, equal error rate and true positive rates at fixed false positive rates.
+- **AI quality assurance** (UNHCR). Built a Python package that checks AI-suggested article classifications against a versioned taxonomy, ties each decision to its source and records the approved evidence. 405 automated tests.
+- **Satellite analysis** (Uganda). Processed Sentinel-1 radar imagery to map wetland change across five districts. The analysis identified 71 candidate restoration sites, including all 32 proposed by district authorities. Restoration programmes followed, based on the GIS work we did.
 
-<div align="center">
-  <p>
-    I'm passionate about building AI systems that solve meaningful problems and always open to collaborating on<br />interesting projects at the intersection of AI, infrastructure, and real-world applications.
-  </p>
-<div align="center">
-  <a href="https://ug.linkedin.com/in/ejuluwilson">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=wejulu@alumni.cmu.edu">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
-</div>
+## Technical skills
 
-<div align="center">
-  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="200" alt="Coding Animation" />
-</div>
+| | |
+| --- | --- |
+| **AI and machine learning** | PyTorch, scikit-learn, LangGraph, LangChain, retrieval-augmented generation |
+| **Data engineering** | Python, SQL, PySpark, PostgreSQL/PostGIS, Databricks (Certified Data Engineer Associate) |
+| **Products** | FastAPI, React, TypeScript, Power BI, interactive maps |
+| **Cloud and delivery** | Azure, Docker, GitHub Actions, automated testing |
+
+## Get in touch
+
+Have a data or AI problem that needs to become a working product? **[Email me](mailto:wejulu@alumni.cmu.edu)** or find me on **[LinkedIn](https://www.linkedin.com/in/ejuluwilson)**.
